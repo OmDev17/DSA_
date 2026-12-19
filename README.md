@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/OmDev17/DSA_/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/OmDev17/DSA_/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/OmDev17/DSA_/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/OmDev17/DSA_/tree/master/0053-maximum-subarray) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/OmDev17/DSA_/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/OmDev17/DSA_/tree/master/0031-next-permutation) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/OmDev17/DSA_/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/OmDev17/DSA_/tree/master/0086-partition-list) |
