@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/OmDev17/DSA_/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/OmDev17/DSA_/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/OmDev17/DSA_/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/OmDev17/DSA_/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/OmDev17/DSA_/tree/master/0035-search-insert-position) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/OmDev17/DSA_/tree/master/0014-longest-common-prefix) |
 | [0071-simplify-path](https://github.com/OmDev17/DSA_/tree/master/0071-simplify-path) |
 | [1021-remove-outermost-parentheses](https://github.com/OmDev17/DSA_/tree/master/1021-remove-outermost-parentheses) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/OmDev17/DSA_/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -209,4 +211,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/OmDev17/DSA_/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/OmDev17/DSA_/tree/master/0700-search-in-a-binary-search-tree) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/OmDev17/DSA_/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
