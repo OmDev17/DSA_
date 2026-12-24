@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/OmDev17/DSA_/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/OmDev17/DSA_/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0238-product-of-array-except-self](https://github.com/OmDev17/DSA_/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/OmDev17/DSA_/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/OmDev17/DSA_/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/OmDev17/DSA_/tree/master/1480-running-sum-of-1d-array) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/OmDev17/DSA_/tree/master/0238-product-of-array-except-self) |
 | [1480-running-sum-of-1d-array](https://github.com/OmDev17/DSA_/tree/master/1480-running-sum-of-1d-array) |
 ## Linked List
 |  |
