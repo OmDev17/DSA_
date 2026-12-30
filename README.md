@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/OmDev17/DSA_/tree/master/0031-next-permutation) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/OmDev17/DSA_/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/OmDev17/DSA_/tree/master/0086-partition-list) |
+| [0125-valid-palindrome](https://github.com/OmDev17/DSA_/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/OmDev17/DSA_/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/OmDev17/DSA_/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/OmDev17/DSA_/tree/master/0148-sort-list) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/OmDev17/DSA_/tree/master/0014-longest-common-prefix) |
 | [0071-simplify-path](https://github.com/OmDev17/DSA_/tree/master/0071-simplify-path) |
+| [0125-valid-palindrome](https://github.com/OmDev17/DSA_/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/OmDev17/DSA_/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/OmDev17/DSA_/tree/master/1021-remove-outermost-parentheses) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/OmDev17/DSA_/tree/master/2696-minimum-string-length-after-removing-substrings) |
