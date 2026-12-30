@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/OmDev17/DSA_/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/OmDev17/DSA_/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/OmDev17/DSA_/tree/master/0160-intersection-of-two-linked-lists) |
+| [0344-reverse-string](https://github.com/OmDev17/DSA_/tree/master/0344-reverse-string) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/OmDev17/DSA_/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/OmDev17/DSA_/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Greedy
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/OmDev17/DSA_/tree/master/0014-longest-common-prefix) |
 | [0071-simplify-path](https://github.com/OmDev17/DSA_/tree/master/0071-simplify-path) |
+| [0344-reverse-string](https://github.com/OmDev17/DSA_/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/OmDev17/DSA_/tree/master/1021-remove-outermost-parentheses) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/OmDev17/DSA_/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/OmDev17/DSA_/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
