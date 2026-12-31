@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/OmDev17/DSA_/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/OmDev17/DSA_/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/OmDev17/DSA_/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/OmDev17/DSA_/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/OmDev17/DSA_/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/OmDev17/DSA_/tree/master/1480-running-sum-of-1d-array) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/OmDev17/DSA_/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/OmDev17/DSA_/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/OmDev17/DSA_/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/OmDev17/DSA_/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/OmDev17/DSA_/tree/master/0344-reverse-string) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/OmDev17/DSA_/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/OmDev17/DSA_/tree/master/2149-rearrange-array-elements-by-sign) |
