@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/OmDev17/DSA_/tree/master/0128-longest-consecutive-sequence) |
 | [0164-maximum-gap](https://github.com/OmDev17/DSA_/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/OmDev17/DSA_/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/OmDev17/DSA_/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/OmDev17/DSA_/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/OmDev17/DSA_/tree/master/1470-shuffle-the-array) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/OmDev17/DSA_/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/OmDev17/DSA_/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/OmDev17/DSA_/tree/master/0189-rotate-array) |
 | [3870-count-commas-in-range](https://github.com/OmDev17/DSA_/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/OmDev17/DSA_/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/OmDev17/DSA_/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/OmDev17/DSA_/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/OmDev17/DSA_/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/OmDev17/DSA_/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/OmDev17/DSA_/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/OmDev17/DSA_/tree/master/0344-reverse-string) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/OmDev17/DSA_/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/OmDev17/DSA_/tree/master/2149-rearrange-array-elements-by-sign) |
