@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/OmDev17/DSA_/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/OmDev17/DSA_/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/OmDev17/DSA_/tree/master/0344-reverse-string) |
+| [0796-rotate-string](https://github.com/OmDev17/DSA_/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/OmDev17/DSA_/tree/master/1021-remove-outermost-parentheses) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/OmDev17/DSA_/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/OmDev17/DSA_/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -252,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/OmDev17/DSA_/tree/master/0164-maximum-gap) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/OmDev17/DSA_/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
