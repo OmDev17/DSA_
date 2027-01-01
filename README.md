@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/OmDev17/DSA_/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/OmDev17/DSA_/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/OmDev17/DSA_/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3731-find-missing-elements](https://github.com/OmDev17/DSA_/tree/master/3731-find-missing-elements) |
 ## Matrix
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/OmDev17/DSA_/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/OmDev17/DSA_/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/OmDev17/DSA_/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/OmDev17/DSA_/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -132,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/OmDev17/DSA_/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/OmDev17/DSA_/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/OmDev17/DSA_/tree/master/0344-reverse-string) |
+| [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/OmDev17/DSA_/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/OmDev17/DSA_/tree/master/1021-remove-outermost-parentheses) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/OmDev17/DSA_/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -245,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0164-maximum-gap](https://github.com/OmDev17/DSA_/tree/master/0164-maximum-gap) |
+| [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 ## Radix Sort
 |  |
 | ------- |
@@ -257,4 +262,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/OmDev17/DSA_/tree/master/0796-rotate-string) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
