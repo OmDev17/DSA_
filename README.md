@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/OmDev17/DSA_/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/OmDev17/DSA_/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/OmDev17/DSA_/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/OmDev17/DSA_/tree/master/0485-max-consecutive-ones) |
 | [1470-shuffle-the-array](https://github.com/OmDev17/DSA_/tree/master/1470-shuffle-the-array) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/OmDev17/DSA_/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/OmDev17/DSA_/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/OmDev17/DSA_/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 | [3870-count-commas-in-range](https://github.com/OmDev17/DSA_/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/OmDev17/DSA_/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/OmDev17/DSA_/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/OmDev17/DSA_/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/OmDev17/DSA_/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/OmDev17/DSA_/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3731-find-missing-elements](https://github.com/OmDev17/DSA_/tree/master/3731-find-missing-elements) |
@@ -94,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/OmDev17/DSA_/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/OmDev17/DSA_/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/OmDev17/DSA_/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/OmDev17/DSA_/tree/master/3731-find-missing-elements) |
@@ -160,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/OmDev17/DSA_/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/OmDev17/DSA_/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/OmDev17/DSA_/tree/master/0074-search-a-2d-matrix) |
+| [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -267,4 +272,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
