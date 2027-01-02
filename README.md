@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/OmDev17/DSA_/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/OmDev17/DSA_/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/OmDev17/DSA_/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/OmDev17/DSA_/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/OmDev17/DSA_/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/OmDev17/DSA_/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/OmDev17/DSA_/tree/master/0128-longest-consecutive-sequence) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/OmDev17/DSA_/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/OmDev17/DSA_/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/OmDev17/DSA_/tree/master/0031-next-permutation) |
+| [0075-sort-colors](https://github.com/OmDev17/DSA_/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/OmDev17/DSA_/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0086-partition-list](https://github.com/OmDev17/DSA_/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/OmDev17/DSA_/tree/master/0125-valid-palindrome) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/OmDev17/DSA_/tree/master/0015-3sum) |
+| [0075-sort-colors](https://github.com/OmDev17/DSA_/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/OmDev17/DSA_/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/OmDev17/DSA_/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/OmDev17/DSA_/tree/master/0164-maximum-gap) |
@@ -282,4 +285,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/OmDev17/DSA_/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/OmDev17/DSA_/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
