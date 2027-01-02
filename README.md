@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/OmDev17/DSA_/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/OmDev17/DSA_/tree/master/1796-second-largest-digit-in-a-string) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/OmDev17/DSA_/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/OmDev17/DSA_/tree/master/3731-find-missing-elements) |
 ## Divide and Conquer
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 | [0796-rotate-string](https://github.com/OmDev17/DSA_/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/OmDev17/DSA_/tree/master/1021-remove-outermost-parentheses) |
+| [1796-second-largest-digit-in-a-string](https://github.com/OmDev17/DSA_/tree/master/1796-second-largest-digit-in-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/OmDev17/DSA_/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/OmDev17/DSA_/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3174-clear-digits](https://github.com/OmDev17/DSA_/tree/master/3174-clear-digits) |
