@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0164-maximum-gap](https://github.com/OmDev17/DSA_/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/OmDev17/DSA_/tree/master/0189-rotate-array) |
+| [0229-majority-element-ii](https://github.com/OmDev17/DSA_/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/OmDev17/DSA_/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/OmDev17/DSA_/tree/master/0283-move-zeroes) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/OmDev17/DSA_/tree/master/0148-sort-list) |
 | [0164-maximum-gap](https://github.com/OmDev17/DSA_/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/OmDev17/DSA_/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/OmDev17/DSA_/tree/master/1877-minimize-maximum-pair-sum-in-array) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/OmDev17/DSA_/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/OmDev17/DSA_/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/OmDev17/DSA_/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/OmDev17/DSA_/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/OmDev17/DSA_/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -120,11 +123,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/OmDev17/DSA_/tree/master/0229-majority-element-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/OmDev17/DSA_/tree/master/0451-sort-characters-by-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/OmDev17/DSA_/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/OmDev17/DSA_/tree/master/0229-majority-element-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
